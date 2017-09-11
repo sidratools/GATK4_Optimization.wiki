@@ -37,7 +37,7 @@ This following summary provides the execution time of various steps across 3 dif
 
 ### Comparison of concordance/discordance across 3 pipelines^
 ^ Thanks to Najeeb 
-
+![](https://github.com/sidratools/GATK4_Optimization/blob/master/NGS%20pipeline%20-%20comparision.png)
 
 
 ### Reference 
