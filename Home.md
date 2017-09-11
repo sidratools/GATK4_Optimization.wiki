@@ -21,7 +21,8 @@ The next generation variant discovery workflow using GATK 4.0 is completely diff
  
 The next generation variant discovery workflow is developed based on Broad institute recommendations. We used GATK 3.7, GATK 4.0 beta2, GATK 4.0 Spark and Fake GATK 4.0 Spark versions. The workflow steps are summarized in the following Figure. 
 
-  ![](https://github.com/sidratools/GATK4_Optimization/blob/master/Next%20generation%20variant%20discovery%20workflow.png)
+![](https://github.com/sidratools/GATK4_Optimization/blob/master/Graphs/Next%20generation%20variant%20discovery%20workflow.png)
+ 
 
 ## Data set used for benchmarking 
 
@@ -33,12 +34,12 @@ We used Platinum Genomes project data (NA12878, NA12891 and NA12892) for benchma
 
 This following summary provides the execution time of various steps across 3 different pipelines.
  
-![](https://github.com/sidratools/GATK4_Optimization/blob/master/NGS%20workflow%20-%20Execution%20time%20for%20NA12892.png)
+![](https://github.com/sidratools/GATK4_Optimization/blob/master/Graphs/NGS%20workflow%20-%20Execution%20time%20for%20NA12892.png)
 
 ### Comparison of concordance/discordance across 3 pipelines^
 ^ Thanks to Najeeb 
-![](https://github.com/sidratools/GATK4_Optimization/blob/master/NGS%20pipeline%20-%20comparision.png)
 
+![](https://github.com/sidratools/GATK4_Optimization/blob/master/Graphs/NGS%20pipeline%20-%20comparision.png)
 
 ### Reference 
 
