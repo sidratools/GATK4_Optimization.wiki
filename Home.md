@@ -21,7 +21,7 @@ The next generation variant discovery workflow using GATK 4.0 is completely diff
  
 The next generation variant discovery workflow is developed based on Broad institute recommendations. We used GATK 3.7, GATK 4.0 beta2, GATK 4.0 Spark and Fake GATK 4.0 Spark versions. The workflow steps are summarized in the following Figure. 
 
-  
+  ![](https://github.com/sidratools/GATK4_Optimization/blob/master/Next%20generation%20variant%20discovery%20workflow.png)
 
 
 
