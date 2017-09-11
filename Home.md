@@ -31,9 +31,9 @@ We used Platinum Genomes project data (NA12878, NA12891 and NA12892) for benchma
 
 ### Comparison of Execution time 
 
-This following summary provides the execution time of various steps across 3 different pipelines. 
-
-https://github.com/sidratools/GATK4_Optimization/blob/master/NGS%20workflow%20-%20Execution%20time%20for%20NA12892.png
+This following summary provides the execution time of various steps across 3 different pipelines.
+ 
+![](https://github.com/sidratools/GATK4_Optimization/blob/master/NGS%20workflow%20-%20Execution%20time%20for%20NA12892.png)
 
 ### Reference 
 
