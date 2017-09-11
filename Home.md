@@ -23,6 +23,28 @@ The next generation variant discovery workflow is developed based on Broad insti
 
   ![](https://github.com/sidratools/GATK4_Optimization/blob/master/Next%20generation%20variant%20discovery%20workflow.png)
 
+## Data set used for benchmarking 
+
+We used Platinum Genomes project data (NA12878, NA12891 and NA12892) for benchmarking. 
+
+## Comparison across 4 different pipelines
 
 
+
+### Reference 
+
+1. Platinum Genomes project data: https://www.illumina.com/platinumgenomes.html 
+2. 
+
+## Contact details 
+
+Nagarajan Kathiresan, Ph.D.
+Staff Scientist – High Performance Computing , 
+Research Branch, Biomedical Informatics Division,
+Sidra Medical and Research Center,
+OPC Building, Outpatient Clinic, Floor 5, 
+Al Luqta Street, 
+Education City North Campus, 
+Qatar Foundation, P.O. Box 26999, Doha, Qatar 
+nkathiresan@sidra.org| www.sidra.org
 
